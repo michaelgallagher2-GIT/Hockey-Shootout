@@ -1,2 +1,0 @@
-# Hockey-Shootout
-Shootout game 
